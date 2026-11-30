@@ -1,33 +1,33 @@
 {
-  "tickerText": "[TENNIS] Spain and three-time champion Italy meet in Sunday's Davis Cup final in Bologna as Carlos Alcaraz targets a first Ensaladera against Lorenzo Musetti and Flavio Cobolli without the injured Jannik Sinner • [SQUASH] The PSA Platinum Milwaukee Hong Kong Squash Open begins November 30 with World No. 1 Amina Orfi, Mostafa Asal and Paul Coll opening main-draw play at HKFC, HKSC and Edinburgh Place • [BADMINTON] Kunlavut Vitidsarn reclaimed men's world No. 1 on 91,585 points after the Hong Kong Open as the HSBC BWF World Tour Finals field is set for Hangzhou December 9–13 • [PICKLEBALL] Hunter Johnson took men's singles at the Proton Daytona Beach Open while Judit Castillo won women's singles and Anna Bright and Anna Leigh Waters stretched their PPA doubles streak to 19 • [TABLE TENNIS] Shunsuke Togami and Honoka Hashimoto clinched the last WTT Finals Hong Kong singles berths in Muscat as Olympic champions Wang Chuqin and Sun Yingsha earned the mixed-doubles wildcard for Kai Tak December 9–13",
+  "tickerText": "[TENNIS] Italy won a fourth straight Davis Cup in Bologna as Lorenzo Musetti and Andrea Vavassori beat Carlos Alcaraz and Marcel Granollers 6-2, 7-5 in the deciding doubles after Musetti topped Rafael Jodar and Alcaraz leveled against Flavio Cobolli • [SQUASH] Main-draw play opens at the PSA Platinum Milwaukee Hong Kong Squash Open on November 30 with World No. 1 Amina Orfi, defending champion Mostafa Asal and Paul Coll among the stars at HKSC, HKFC and Edinburgh Place through December 6 • [BADMINTON] Supanida Katethong ended a rough run by winning women's singles at the Syed Modi India International, beating Tanvi Sharma 11-21, 21-12, 21-15 as Arnaud Merkle took men's singles on Championship Monday • [PICKLEBALL] The Veolia Malibu Showcase at Pepperdine runs December 14–20 with more than $1 million in payouts and 500 ranking points per title as pro registration closes November 30 ahead of qualifying on Championship Court • [TABLE TENNIS] WTT Finals Hong Kong at Kai Tak Arena December 9–13 locked its 16-man and 16-woman singles fields after Muscat, with Shunsuke Togami and Honoka Hashimoto among the last qualifiers and Wang Chuqin and Sun Yingsha taking the mixed-doubles wildcard",
   "newsItems": [
     {
-      "title": "Davis Cup Final Day",
-      "excerpt": "Spain meet defending champion Italy on Sunday in Bologna after Carlos Alcaraz routed Arthur Fery 6-2, 6-1 in the semis; Alcaraz is slated for Flavio Cobolli with Lorenzo Musetti facing Rafael Jodar.",
-      "date": "November 29, 2026",
+      "title": "Italy Four-Peats",
+      "excerpt": "Lorenzo Musetti beat Rafael Jodar and teamed with Andrea Vavassori to defeat Carlos Alcaraz and Marcel Granollers 6-2, 7-5 in the deciding doubles as Italy won a fourth consecutive Davis Cup in Bologna.",
+      "date": "November 30, 2026",
       "category": "Tennis",
-      "link": "https://apnews.com/article/tennis-davis-cup-alcaraz-fery-britain-spain-9b271b126156d98b3abee32bb7009266"
+      "link": "https://www.atptour.com/en/news/spain-italy-davis-cup-2026-final-doubles"
     },
     {
-      "title": "View Reclaims No. 1",
-      "excerpt": "Thailand's Kunlavut Vitidsarn returned to men's singles No. 1 with 91,585 points after reaching the Hong Kong Open final despite withdrawing injured against Anders Antonsen on Championship Sunday.",
-      "date": "November 29, 2026",
+      "title": "Katethong Rebounds",
+      "excerpt": "Supanida Katethong closed the Syed Modi India International with a comeback win over Tanvi Sharma after early exits in 13 of her previous 15 events, snapping an eight-month title drought story on the women's circuit.",
+      "date": "November 30, 2026",
       "category": "Badminton",
-      "link": "https://www.nationthailand.com/news/sport/40073879"
+      "link": "https://bwfworldtour.bwfbadminton.com/news-single/2026/11/30/syed-modi-katethong-rediscovers-winning-touch/"
     },
     {
-      "title": "Johnson Rules Daytona",
-      "excerpt": "Hunter Johnson beat Federico Staksrud 11-8, 11-7 for men's singles gold at the Proton Daytona Beach Open as Judit Castillo downed Kiora Kunimoto for women's singles.",
-      "date": "November 29, 2026",
+      "title": "Malibu Next Stop",
+      "excerpt": "The Carvana PPA Tour's Veolia Malibu Showcase opens December 14 at Pepperdine with every No. 1 seed entered, $1.06 million on the line and pro registration due November 30 before qualifying on December 15.",
+      "date": "November 30, 2026",
       "category": "Pickleball",
-      "link": "https://www.ppatour.com/championship-sunday-standout-stats-from-the-proton-daytona-beach-open/"
+      "link": "https://www.ppatour.com/events/2026/veolia-malibu-cup/"
     },
     {
-      "title": "Finals Berths Sealed",
-      "excerpt": "Muscat champions Shunsuke Togami and Honoka Hashimoto grabbed the last men's and women's singles spots for WTT Finals Hong Kong; Wang Chuqin and Sun Yingsha received the sole mixed-doubles wildcard.",
-      "date": "November 29, 2026",
+      "title": "Kai Tak Field Set",
+      "excerpt": "WTT confirmed the WTT Finals Hong Kong singles lineups after Muscat, with Shunsuke Togami and Honoka Hashimoto among the last men's and women's qualifiers and Wang Chuqin and Sun Yingsha handed the sole mixed-doubles wildcard.",
+      "date": "November 30, 2026",
       "category": "Table Tennis",
-      "link": "https://english.news.cn/20261123/6eac716d0d91476cad5f2996e184bebc/c.html"
+      "link": "https://pingpongpulse.com/en/news/6851"
     }
   ]
 }
