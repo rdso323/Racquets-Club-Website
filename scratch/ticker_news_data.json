@@ -1,33 +1,33 @@
 {
-  "tickerText": "[TENNIS] Italy won a fourth straight Davis Cup in Bologna as Lorenzo Musetti and Andrea Vavassori beat Carlos Alcaraz and Marcel Granollers 6-2, 7-5 in the deciding doubles after Musetti topped Rafael Jodar and Alcaraz leveled against Flavio Cobolli • [SQUASH] Main-draw play opens at the PSA Platinum Milwaukee Hong Kong Squash Open on November 30 with World No. 1 Amina Orfi, defending champion Mostafa Asal and Paul Coll among the stars at HKSC, HKFC and Edinburgh Place through December 6 • [BADMINTON] Supanida Katethong ended a rough run by winning women's singles at the Syed Modi India International, beating Tanvi Sharma 11-21, 21-12, 21-15 as Arnaud Merkle took men's singles on Championship Monday • [PICKLEBALL] The Veolia Malibu Showcase at Pepperdine runs December 14–20 with more than $1 million in payouts and 500 ranking points per title as pro registration closes November 30 ahead of qualifying on Championship Court • [TABLE TENNIS] WTT Finals Hong Kong at Kai Tak Arena December 9–13 locked its 16-man and 16-woman singles fields after Muscat, with Shunsuke Togami and Honoka Hashimoto among the last qualifiers and Wang Chuqin and Sun Yingsha taking the mixed-doubles wildcard",
+  "tickerText": "[TENNIS] Lorenzo Musetti went 5-0 in Bologna as he and Andrea Vavassori beat Carlos Alcaraz and Marcel Granollers 6-2, 7-5 in the deciding doubles to give Italy a fourth straight Davis Cup after Alcaraz had leveled the final against Flavio Cobolli • [SQUASH] Round two of the PSA Platinum Milwaukee Hong Kong Open hits HK Squash Centre on December 1 as Abhay Singh, fresh off an 11-0 second game over Sam Todd, meets Joel Makin while defending champions Mostafa Asal and Nour El Sherbini headline the last 16 through December 6 • [BADMINTON] The BWF approved a sweeping overhaul of its major team events—24-team league tables for Sudirman and Thomas & Uber Cups plus a best-of-three Thomas/Uber match format from 2028—as qualifiers lock in for the $3.5m HSBC BWF World Tour Finals in Hangzhou on December 9–13 • [PICKLEBALL] Pro registration for the season-ending Veolia Malibu Showcase closed November 30 ahead of December 14–20 at Pepperdine, where every No. 1 seed is entered and $1.06 million in payouts will decide the last 500-point shake-up of the Carvana PPA Tour calendar • [TABLE TENNIS] China, Korea and France stayed perfect on day two at the ITTF Mixed Team World Cup in Chengdu while Wang Chuqin and Sun Yingsha helped blank Hong Kong 8-1, with Japan edging Germany 8-4 as the $1.3m WTT Finals Hong Kong field gears up for Kai Tak Arena on December 9–13",
   "newsItems": [
     {
-      "title": "Italy Four-Peats",
-      "excerpt": "Lorenzo Musetti beat Rafael Jodar and teamed with Andrea Vavassori to defeat Carlos Alcaraz and Marcel Granollers 6-2, 7-5 in the deciding doubles as Italy won a fourth consecutive Davis Cup in Bologna.",
-      "date": "November 30, 2026",
+      "title": "Bologna Dynasty",
+      "excerpt": "Lorenzo Musetti capped a 5-0 Davis Cup Final 8 run as he and Andrea Vavassori defeated Carlos Alcaraz and Marcel Granollers 6-2, 7-5 in the doubles decider, giving Italy a fourth consecutive title after Musetti beat Rafael Jodar and Alcaraz leveled against Flavio Cobolli.",
+      "date": "December 1, 2026",
       "category": "Tennis",
       "link": "https://www.atptour.com/en/news/spain-italy-davis-cup-2026-final-doubles"
     },
     {
-      "title": "Katethong Rebounds",
-      "excerpt": "Supanida Katethong closed the Syed Modi India International with a comeback win over Tanvi Sharma after early exits in 13 of her previous 15 events, snapping an eight-month title drought story on the women's circuit.",
-      "date": "November 30, 2026",
+      "title": "BWF Reset",
+      "excerpt": "The BWF signed off on 24-team league-and-knockout formats for Sudirman and Thomas & Uber Cups, a best-of-three match structure for Thomas & Uber from 2028, and Olympic-style group stages at the World Championships from 2027 alongside hosts through 2030 including Mississauga and New Delhi.",
+      "date": "December 1, 2026",
       "category": "Badminton",
-      "link": "https://bwfworldtour.bwfbadminton.com/news-single/2026/11/30/syed-modi-katethong-rediscovers-winning-touch/"
+      "link": "https://bwfbadminton.com/news-single/2026/11/25/new-look-badminton-for-bwf-major-championships"
     },
     {
-      "title": "Malibu Next Stop",
-      "excerpt": "The Carvana PPA Tour's Veolia Malibu Showcase opens December 14 at Pepperdine with every No. 1 seed entered, $1.06 million on the line and pro registration due November 30 before qualifying on December 15.",
-      "date": "November 30, 2026",
+      "title": "Malibu Countdown",
+      "excerpt": "The Carvana PPA Tour's Veolia Malibu Showcase opens December 14 at Pepperdine with every No. 1 seed in the draw, $1,063,327 on the line and 500 ranking points per division title after pro registration closed November 30 ahead of qualifying on Championship Court.",
+      "date": "December 1, 2026",
       "category": "Pickleball",
       "link": "https://www.ppatour.com/events/2026/veolia-malibu-cup/"
     },
     {
-      "title": "Kai Tak Field Set",
-      "excerpt": "WTT confirmed the WTT Finals Hong Kong singles lineups after Muscat, with Shunsuke Togami and Honoka Hashimoto among the last men's and women's qualifiers and Wang Chuqin and Sun Yingsha handed the sole mixed-doubles wildcard.",
-      "date": "November 30, 2026",
+      "title": "Chengdu Leaders",
+      "excerpt": "Day two at the ITTF Mixed Team World Cup left China, Korea Republic and France unbeaten in Group 1 as Kuai Man and Lin Shidong opened an 8-1 win over Hong Kong and Japan held off Germany 8-4, with 20 teams chasing the title through December 6 in Chengdu.",
+      "date": "December 1, 2026",
       "category": "Table Tennis",
-      "link": "https://pingpongpulse.com/en/news/6851"
+      "link": "https://www.ittf.com/2026/11/30/france-china-and-korea-republic-stay-perfect-as-japan-beat-germany-on-day-2/"
     }
   ]
 }
