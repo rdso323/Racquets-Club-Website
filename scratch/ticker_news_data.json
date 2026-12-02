@@ -1,33 +1,33 @@
 {
-  "tickerText": "[TENNIS] Lorenzo Musetti went 5-0 in Bologna as he and Andrea Vavassori beat Carlos Alcaraz and Marcel Granollers 6-2, 7-5 in the deciding doubles to give Italy a fourth straight Davis Cup after Alcaraz had leveled the final against Flavio Cobolli • [SQUASH] Round two of the PSA Platinum Milwaukee Hong Kong Open hits HK Squash Centre on December 1 as Abhay Singh, fresh off an 11-0 second game over Sam Todd, meets Joel Makin while defending champions Mostafa Asal and Nour El Sherbini headline the last 16 through December 6 • [BADMINTON] The BWF approved a sweeping overhaul of its major team events—24-team league tables for Sudirman and Thomas & Uber Cups plus a best-of-three Thomas/Uber match format from 2028—as qualifiers lock in for the $3.5m HSBC BWF World Tour Finals in Hangzhou on December 9–13 • [PICKLEBALL] Pro registration for the season-ending Veolia Malibu Showcase closed November 30 ahead of December 14–20 at Pepperdine, where every No. 1 seed is entered and $1.06 million in payouts will decide the last 500-point shake-up of the Carvana PPA Tour calendar • [TABLE TENNIS] China, Korea and France stayed perfect on day two at the ITTF Mixed Team World Cup in Chengdu while Wang Chuqin and Sun Yingsha helped blank Hong Kong 8-1, with Japan edging Germany 8-4 as the $1.3m WTT Finals Hong Kong field gears up for Kai Tak Arena on December 9–13",
+  "tickerText": "[TENNIS] Roger Federer and Rafael Nadal shared a court at the Rafa Nadal Academy in Mallorca for the first time since the 2022 Laver Cup farewell, while the ATP unveiled its 2026 Awards nominees and Valentin Vacherot beat Stefanos Tsitsipas to reach the Tokyo Open quarter-finals • [SQUASH] Round two of the PSA Platinum Milwaukee Hong Kong Open continues at HK Squash Centre on December 2, with Paul Coll, Karim Gawad and Hania El Hammamy in bottom-half action after Rowan Elaraby upset world No. 1 Amina Orfi and Abhay Singh ousted Joel Makin on day two • [BADMINTON] The BWF confirmed all HSBC World Tour Finals qualifiers have accepted invitations to Hangzhou; the $3.5m season finale runs December 9–13 with group draws set for December 5 • [PICKLEBALL] PPA Tour Canada wraps Toronto 125 with five players earning first international titles as the Vancouver 125 opens December 3 at The Nest in Delta, B.C., alongside Junior PPA Finals and the APP Tour Championships • [TABLE TENNIS] Day four of the ITTF Mixed Team World Cup in Chengdu saw France defeat Croatia 8–3, Sweden beat Brazil 8–3 and Germany roll past the United States 8–3, with China–France and India–Sweden among the evening fixtures ahead of the December 9 WTT Finals in Hong Kong",
   "newsItems": [
     {
-      "title": "Bologna Dynasty",
-      "excerpt": "Lorenzo Musetti capped a 5-0 Davis Cup Final 8 run as he and Andrea Vavassori defeated Carlos Alcaraz and Marcel Granollers 6-2, 7-5 in the doubles decider, giving Italy a fourth consecutive title after Musetti beat Rafael Jodar and Alcaraz leveled against Flavio Cobolli.",
-      "date": "December 1, 2026",
+      "title": "Federer & Nadal Reunite",
+      "excerpt": "Roger Federer and Rafael Nadal hit together at the Rafa Nadal Academy in Mallorca for the first time since their emotional 2022 Laver Cup goodbye, reigniting fan hopes for future exhibitions.",
+      "date": "December 2, 2026",
       "category": "Tennis",
-      "link": "https://www.atptour.com/en/news/spain-italy-davis-cup-2026-final-doubles"
+      "link": "https://www.atptour.com/en/news/federer-at-nadal-academy-december-2026"
     },
     {
-      "title": "BWF Reset",
-      "excerpt": "The BWF signed off on 24-team league-and-knockout formats for Sudirman and Thomas & Uber Cups, a best-of-three match structure for Thomas & Uber from 2028, and Olympic-style group stages at the World Championships from 2027 alongside hosts through 2030 including Mississauga and New Delhi.",
-      "date": "December 1, 2026",
-      "category": "Badminton",
-      "link": "https://bwfbadminton.com/news-single/2026/11/25/new-look-badminton-for-bwf-major-championships"
+      "title": "Elaraby Stuns Orfi",
+      "excerpt": "Rowan Elaraby ended world No. 1 Amina Orfi's 20-match win streak with a 3–2 upset at the Milwaukee Hong Kong Open, while Abhay Singh beat Joel Makin in five to reach his first major PSA quarter-final.",
+      "date": "December 2, 2026",
+      "category": "Squash",
+      "link": "https://www.squashinfo.com/latest-news/8649-elaraby-stuns-world-no1-orfi-on-hong-kong-open-day-two"
     },
     {
-      "title": "Malibu Countdown",
-      "excerpt": "The Carvana PPA Tour's Veolia Malibu Showcase opens December 14 at Pepperdine with every No. 1 seed in the draw, $1,063,327 on the line and 500 ranking points per division title after pro registration closed November 30 ahead of qualifying on Championship Court.",
-      "date": "December 1, 2026",
+      "title": "Vancouver Bound",
+      "excerpt": "Toronto 125 crowned five first-time PPA Canada champions over the weekend; the tour heads west for the Vancouver 125 on December 3–6 at The Nest in Delta, the final Canadian stop of 2026.",
+      "date": "December 2, 2026",
       "category": "Pickleball",
-      "link": "https://www.ppatour.com/events/2026/veolia-malibu-cup/"
+      "link": "https://pickleball.com/news/five-players-earn-first-international-titles-at-ppa-canada-toronto-125"
     },
     {
-      "title": "Chengdu Leaders",
-      "excerpt": "Day two at the ITTF Mixed Team World Cup left China, Korea Republic and France unbeaten in Group 1 as Kuai Man and Lin Shidong opened an 8-1 win over Hong Kong and Japan held off Germany 8-4, with 20 teams chasing the title through December 6 in Chengdu.",
-      "date": "December 1, 2026",
+      "title": "Chengdu Group Stage",
+      "excerpt": "France, Sweden and Germany posted 8–3 wins on day four of the ITTF Mixed Team World Cup in Chengdu, with 20 nations chasing semi-final berths through December 6 before attention shifts to the WTT Finals Hong Kong.",
+      "date": "December 2, 2026",
       "category": "Table Tennis",
-      "link": "https://www.ittf.com/2026/11/30/france-china-and-korea-republic-stay-perfect-as-japan-beat-germany-on-day-2/"
+      "link": "https://www.ittf.com/2026/12/01/unbeaten-china-and-japan-power-on-as-russia-edge-chinese-taipei-in-group-2-thriller-on-day-3/"
     }
   ]
 }
