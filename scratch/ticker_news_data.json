@@ -1,33 +1,33 @@
 {
-  "tickerText": "[TENNIS] Roger Federer and Rafael Nadal shared a court at the Rafa Nadal Academy in Mallorca for the first time since the 2022 Laver Cup farewell, while the ATP unveiled its 2026 Awards nominees and Valentin Vacherot beat Stefanos Tsitsipas to reach the Tokyo Open quarter-finals • [SQUASH] Round two of the PSA Platinum Milwaukee Hong Kong Open continues at HK Squash Centre on December 2, with Paul Coll, Karim Gawad and Hania El Hammamy in bottom-half action after Rowan Elaraby upset world No. 1 Amina Orfi and Abhay Singh ousted Joel Makin on day two • [BADMINTON] The BWF confirmed all HSBC World Tour Finals qualifiers have accepted invitations to Hangzhou; the $3.5m season finale runs December 9–13 with group draws set for December 5 • [PICKLEBALL] PPA Tour Canada wraps Toronto 125 with five players earning first international titles as the Vancouver 125 opens December 3 at The Nest in Delta, B.C., alongside Junior PPA Finals and the APP Tour Championships • [TABLE TENNIS] Day four of the ITTF Mixed Team World Cup in Chengdu saw France defeat Croatia 8–3, Sweden beat Brazil 8–3 and Germany roll past the United States 8–3, with China–France and India–Sweden among the evening fixtures ahead of the December 9 WTT Finals in Hong Kong",
+  "tickerText": "[TENNIS] The ATP unveiled its 2026 Awards shortlists with Carlos Alcaraz, Gael Monfils and Stan Wawrinka among the sportsmanship nominees as winners are due the week of December 14, while Challenger quarter-finals roll on in Trnava and Chisinau on December 3 • [SQUASH] The PSA Platinum Milwaukee Hong Kong Open moves to Edinburgh Place for quarter-finals from December 3, with Rowan Elaraby set to face Fayrouz Aboelkheir after upsetting world No. 1 Amina Orfi and Abhay Singh into the men's last eight after a five-set win over Joel Makin • [BADMINTON] BWF's proposed 2028 Thomas and Uber Cup format—three matches per tie instead of five—has drawn a boycott threat from Malaysia as all HSBC World Tour Finals qualifiers prepare for Hangzhou with group draws on December 5 • [PICKLEBALL] PPA Tour Canada's season finale Vancouver 125 begins December 3 at The Nest in Delta, B.C., with 268 players across pro and amateur brackets and C$10,000 on the line through December 6 • [TABLE TENNIS] Day five of the ITTF Mixed Team World Cup in Chengdu opens December 3 with group sessions nine and ten as China, Japan and Russia chase semi-final spots ahead of knockout play from December 5",
   "newsItems": [
     {
-      "title": "Federer & Nadal Reunite",
-      "excerpt": "Roger Federer and Rafael Nadal hit together at the Rafa Nadal Academy in Mallorca for the first time since their emotional 2022 Laver Cup goodbye, reigniting fan hopes for future exhibitions.",
-      "date": "December 2, 2026",
+      "title": "ATP Awards Shortlist",
+      "excerpt": "The ATP named its 2026 Awards nominees, including Carlos Alcaraz, Gael Monfils and Stan Wawrinka for sportsmanship, with season honours to be announced during the week of December 14.",
+      "date": "December 3, 2026",
       "category": "Tennis",
-      "link": "https://www.atptour.com/en/news/federer-at-nadal-academy-december-2026"
+      "link": "https://www.atptour.com/en/news/atp-awards-2026-categories-nominees"
     },
     {
-      "title": "Elaraby Stuns Orfi",
-      "excerpt": "Rowan Elaraby ended world No. 1 Amina Orfi's 20-match win streak with a 3–2 upset at the Milwaukee Hong Kong Open, while Abhay Singh beat Joel Makin in five to reach his first major PSA quarter-final.",
-      "date": "December 2, 2026",
+      "title": "QF Night at EP",
+      "excerpt": "Hong Kong Open quarter-finals shift to Edinburgh Place on December 3 after Rowan Elaraby's upset of Amina Orfi and Abhay Singh's marathon win over Joel Makin set up a platinum quarter-final lineup.",
+      "date": "December 3, 2026",
       "category": "Squash",
-      "link": "https://www.squashinfo.com/latest-news/8649-elaraby-stuns-world-no1-orfi-on-hong-kong-open-day-two"
+      "link": "https://www.hksquashopen.com/en/tournament-infos"
     },
     {
-      "title": "Vancouver Bound",
-      "excerpt": "Toronto 125 crowned five first-time PPA Canada champions over the weekend; the tour heads west for the Vancouver 125 on December 3–6 at The Nest in Delta, the final Canadian stop of 2026.",
-      "date": "December 2, 2026",
+      "title": "Vancouver 125 Begins",
+      "excerpt": "The PPA Tour Canada season closes with the Vancouver 125 on December 3–6 at The Nest in Delta, featuring 268 entrants, a C$10,000 pro purse, and amateur brackets alongside the pro draw.",
+      "date": "December 3, 2026",
       "category": "Pickleball",
-      "link": "https://pickleball.com/news/five-players-earn-first-international-titles-at-ppa-canada-toronto-125"
+      "link": "https://ppatourcanada.ca/tournament/2026/vancouver-125/"
     },
     {
-      "title": "Chengdu Group Stage",
-      "excerpt": "France, Sweden and Germany posted 8–3 wins on day four of the ITTF Mixed Team World Cup in Chengdu, with 20 nations chasing semi-final berths through December 6 before attention shifts to the WTT Finals Hong Kong.",
-      "date": "December 2, 2026",
+      "title": "Chengdu Day Five",
+      "excerpt": "Group-stage play continues at the ITTF Mixed Team World Cup in Chengdu on December 3, with 20 teams racing toward semifinal berths after India beat Sweden and China edged France on day four.",
+      "date": "December 3, 2026",
       "category": "Table Tennis",
-      "link": "https://www.ittf.com/2026/12/01/unbeaten-china-and-japan-power-on-as-russia-edge-chinese-taipei-in-group-2-thriller-on-day-3/"
+      "link": "https://www.ittf.com/2026/12/02/great-britain-claim-first-win-and-india-down-sweden-as-china-see-off-france-on-day-4/"
     }
   ]
 }
