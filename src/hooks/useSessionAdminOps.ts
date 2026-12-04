@@ -12,10 +12,14 @@ import {
     type Session,
     buildCourtLabels,
     courtFieldsFromSession,
+    filterAttendeesByCourt,
     findUserAttendeeEntry,
     findUserWaitlistEntry,
+    firstOpenCourtSlot,
+    formatAttendee,
     formatWaitlistEntry,
     getCourtsForSession,
+    slotsOnCourt,
     getMaxWaitlistSize,
     getRecurringConfigForSession,
     keepVisibleSkipDates,
@@ -101,14 +105,7 @@ export function useSessionAdminOps({
     const getSessionRoster = (session: Session): string[] => session.attendees || [];
 
     const sessionRequiresCourtForAdd = (session: Session): boolean => {
-        const courts = getCourtsForSession(session, recurringSchedules, disabledBuiltinSchedules);
-        if (courts.length === 0) return false;
-        const maxPerCourt = getSlotsPerCourt(session, recurringSchedules, disabledBuiltinSchedules);
-        const cap = getSessionEnrollmentCap(session, courts, maxPerCourt);
-        if (session.type === 'coaching' && cap > courts.length * maxPerCourt) {
-            return false;
-        }
-        return true;
+        return getCourtsForSession(session, recurringSchedules, disabledBuiltinSchedules).length > 0;
     };
 
     const openEditSession = (session: Session) => {
@@ -495,7 +492,24 @@ export function useSessionAdminOps({
             return;
         }
 
-        const attendeeString = court ? `${uid}|${name}|${email}|${court}` : `${uid}|${name}|${email}`;
+        const courts = getCourtsForSession(session, recurringSchedules, disabledBuiltinSchedules);
+        let attendeeString = formatAttendee(uid, name, email);
+        if (court) {
+            if (courts.length > 0 && !courts.includes(court)) {
+                window.alert('That court is not on this session.');
+                return;
+            }
+            const courtLimit = slotsOnCourt(session, court, recurringSchedules, disabledBuiltinSchedules);
+            const slot = firstOpenCourtSlot(
+                filterAttendeesByCourt(session.attendees || [], court),
+                courtLimit,
+            );
+            if (slot == null) {
+                window.alert(`${court} is full.`);
+                return;
+            }
+            attendeeString = formatAttendee(uid, name, email, court, slot);
+        }
 
         try {
             await setDoc(
@@ -586,7 +600,12 @@ export function useSessionAdminOps({
         const name = parts[1] || 'Player';
         if (!window.confirm(`Are you sure you want to remove ${name} from this session?`)) return;
         try {
-            const result = await removeAttendeeWithPromotion(session, attendeeStr);
+            const result = await removeAttendeeWithPromotion(
+                session,
+                attendeeStr,
+                recurringSchedules,
+                disabledBuiltinSchedules,
+            );
             if (result.promoted && result.promotedUid) {
                 const courtNote = result.promotedCourt ? ` on ${result.promotedCourt}` : '';
                 window.alert(`${result.promotedName} was promoted from the waitlist${courtNote}.`);
