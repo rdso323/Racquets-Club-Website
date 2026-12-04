@@ -297,15 +297,18 @@ export const leaveWaitlist = async (
 export const removeAttendeeWithPromotion = async (
     session: Session,
     attendeeStr: string,
+    customSchedules: AdminRecurringSchedule[] = [],
+    disabledBuiltin: string[] = [],
 ): Promise<PromotionResult> => {
     const sessionRef = doc(db, 'sessions', session.id);
 
     return runTransaction(db, async (tx) => {
         const docSnap = await tx.get(sessionRef);
         const data = readSessionData(session, docSnap.data());
-        const courts = getCourtsForSession(data);
+        const courts = getCourtsForSession(data, customSchedules, disabledBuiltin);
         const maxPerCourt =
-            getDiagramSlotsPerCourt(data, courts) ?? getSlotsPerCourt(data);
+            getDiagramSlotsPerCourt(data, courts, customSchedules, disabledBuiltin) ??
+            getSlotsPerCourt(data, customSchedules, disabledBuiltin);
         let attendees = [...(data.attendees || [])];
         let waitlist = [...(data.waitlist || [])];
 
@@ -316,14 +319,18 @@ export const removeAttendeeWithPromotion = async (
         attendees = attendees.filter((a) => a !== attendeeStr);
         const freedCourt = parseAttendee(attendeeStr).court;
         const freedSlot = parseAttendee(attendeeStr).slotIndex;
-        const courtLimit = freedCourt && coachingCourtSlotCount(data) ? slotsOnCourt(data, freedCourt) : maxPerCourt;
+        const courtLimit = freedCourt
+            ? slotsOnCourt(data, freedCourt, customSchedules, disabledBuiltin)
+            : maxPerCourt;
+        const canPromote =
+            waitlist.length > 0 && (courts.length === 0 || (!!freedCourt && courts.includes(freedCourt)));
 
         let promoted: PromotionResult = { promoted: false };
-        if (waitlist.length > 0) {
+        if (canPromote) {
             const result = promoteFromWaitlist(
                 attendees,
                 waitlist,
-                courts.length > 0 ? freedCourt || undefined : undefined,
+                freedCourt || undefined,
                 courtLimit,
             );
             attendees = result.attendees;
