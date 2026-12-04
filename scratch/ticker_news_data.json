@@ -1,33 +1,33 @@
 {
-  "tickerText": "[TENNIS] The ATP unveiled its 2026 Awards shortlists with Carlos Alcaraz, Gael Monfils and Stan Wawrinka among the sportsmanship nominees as winners are due the week of December 14, while Challenger quarter-finals roll on in Trnava and Chisinau on December 3 • [SQUASH] The PSA Platinum Milwaukee Hong Kong Open moves to Edinburgh Place for quarter-finals from December 3, with Rowan Elaraby set to face Fayrouz Aboelkheir after upsetting world No. 1 Amina Orfi and Abhay Singh into the men's last eight after a five-set win over Joel Makin • [BADMINTON] BWF's proposed 2028 Thomas and Uber Cup format—three matches per tie instead of five—has drawn a boycott threat from Malaysia as all HSBC World Tour Finals qualifiers prepare for Hangzhou with group draws on December 5 • [PICKLEBALL] PPA Tour Canada's season finale Vancouver 125 begins December 3 at The Nest in Delta, B.C., with 268 players across pro and amateur brackets and C$10,000 on the line through December 6 • [TABLE TENNIS] Day five of the ITTF Mixed Team World Cup in Chengdu opens December 3 with group sessions nine and ten as China, Japan and Russia chase semi-final spots ahead of knockout play from December 5",
+  "tickerText": "[TENNIS] Daniil Medvedev will replace injured Jannik Sinner at the Six Kings Slam in Riyadh on December 27–30, the Next Gen ATP Finals head to Reggio Calabria from December 9 with the draw on December 7, and ATP Awards winners land during the week of December 14 after fan voting closed December 3 • [SQUASH] Diego Elias outlasted Victor Crouin in three at the Milwaukee Hong Kong Open on December 3 to set a semi-final with Mostafa Asal, while Nour ElSherbini and Fayrouz Aboelkheir advanced in straight games at Edinburgh Place • [BADMINTON] Qualifiers are set for the HSBC BWF World Tour Finals in Hangzhou on December 9–13, with group draws on December 5, An Se Young chasing a record 12th title of the season, and BWF Player of the Year honorees due at the December 7 gala • [PICKLEBALL] PPA Tour Canada’s Vancouver 125 plays through December 6 in Delta, B.C., with pro men’s singles on December 4, while the Carvana PPA Tour’s Veolia Malibu Showcase opens December 14 at Pepperdine with 500 ranking points on offer • [TABLE TENNIS] China stayed perfect at 8–0 on December 3 at the ITTF Mixed Team World Cup in Chengdu to clinch a semi-final berth, Japan matched that mark in Group 2, and France meets South Korea on December 5 for the last knockout spot in Group 1",
   "newsItems": [
     {
-      "title": "ATP Awards Shortlist",
-      "excerpt": "The ATP named its 2026 Awards nominees, including Carlos Alcaraz, Gael Monfils and Stan Wawrinka for sportsmanship, with season honours to be announced during the week of December 14.",
-      "date": "December 3, 2026",
-      "category": "Tennis",
-      "link": "https://www.atptour.com/en/news/atp-awards-2026-categories-nominees"
-    },
-    {
-      "title": "QF Night at EP",
-      "excerpt": "Hong Kong Open quarter-finals shift to Edinburgh Place on December 3 after Rowan Elaraby's upset of Amina Orfi and Abhay Singh's marathon win over Joel Makin set up a platinum quarter-final lineup.",
-      "date": "December 3, 2026",
-      "category": "Squash",
-      "link": "https://www.hksquashopen.com/en/tournament-infos"
-    },
-    {
-      "title": "Vancouver 125 Begins",
-      "excerpt": "The PPA Tour Canada season closes with the Vancouver 125 on December 3–6 at The Nest in Delta, featuring 268 entrants, a C$10,000 pro purse, and amateur brackets alongside the pro draw.",
-      "date": "December 3, 2026",
-      "category": "Pickleball",
-      "link": "https://ppatourcanada.ca/tournament/2026/vancouver-125/"
-    },
-    {
-      "title": "Chengdu Day Five",
-      "excerpt": "Group-stage play continues at the ITTF Mixed Team World Cup in Chengdu on December 3, with 20 teams racing toward semifinal berths after India beat Sweden and China edged France on day four.",
-      "date": "December 3, 2026",
+      "title": "Chengdu Still Perfect",
+      "excerpt": "China swept Croatia 8–0 and beat Singapore 8–2 on December 3 at the ITTF Mixed Team World Cup in Chengdu, locking up a semi-final berth at 8–0 as Japan also finished the day unbeaten in Group 2.",
+      "date": "December 4, 2026",
       "category": "Table Tennis",
-      "link": "https://www.ittf.com/2026/12/02/great-britain-claim-first-win-and-india-down-sweden-as-china-see-off-france-on-day-4/"
+      "link": "https://en.people.cn/n3/2026/1204/c90000-20526114.html"
+    },
+    {
+      "title": "Elias vs Asal Next",
+      "excerpt": "Diego Elias rallied past Victor Crouin 14-12, 11-9, 13-11 at the Milwaukee Hong Kong Open on December 3 to book a semi-final with defending champion Mostafa Asal after Abhay Singh’s run ended in straight games.",
+      "date": "December 4, 2026",
+      "category": "Squash",
+      "link": "https://www.squashinfo.com/latest-news/8651-elias-overcomes-crouin-to-set-up-asal-hong-kong-semi-showdown"
+    },
+    {
+      "title": "Hangzhou Countdown",
+      "excerpt": "The season’s top eight in each discipline head to Hangzhou for the HSBC BWF World Tour Finals on December 9–13, with group draws on December 5 and An Se Young aiming for an unprecedented 12th title in a single season.",
+      "date": "December 4, 2026",
+      "category": "Badminton",
+      "link": "https://bwfworldtourfinals.bwfbadminton.com/news-single/2026/12/03/an-se-youngs-quest-of-dazzling-dozen"
+    },
+    {
+      "title": "Medvedev In for Riyadh",
+      "excerpt": "Six Kings Slam organisers confirmed Daniil Medvedev will take Jannik Sinner’s slot at the rescheduled December 27–30 exhibition in Riyadh, joining Alcaraz, Zverev, Djokovic, Fritz and De Minaur after Sinner’s knee surgery.",
+      "date": "December 4, 2026",
+      "category": "Tennis",
+      "link": "https://www.globaltennisnews.com/six-kings-slam-2026-medvedev-replaces-sinner/"
     }
   ]
 }
