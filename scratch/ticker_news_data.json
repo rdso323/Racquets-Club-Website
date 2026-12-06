@@ -1,33 +1,33 @@
 {
-  "tickerText": "[TENNIS] Nick Kyrgios will make his return from a one-month ITIA suspension at the Tennis Victoria Premier League in Frankston on December 12, while top seed Martin Landaluce heads to Reggio Calabria for the Next Gen ATP Finals from December 9 and Tomas Machac has hired Mikael Tillstrom as head coach for 2027 • [SQUASH] Hong Kong Open semi-finals play December 5 at Edinburgh Place as Mostafa Asal meets Diego Elias and Paul Coll faces Mohamad Zakaria, while Sivasangari Subramaniam—fresh off PSA November Player of the Month—faces Hania El Hammamy after beating Georgina Kennedy • [BADMINTON] The HSBC BWF World Tour Finals group draw landed in Hangzhou on December 5, putting An Se-young in Group B with Wang Zhi Yi, Tomoka Miyazaki and Ratchanok Intanon as P.V. Sindhu joins Chen Yu Fei and Akane Yamaguchi in Group A ahead of play December 9–13 • [PICKLEBALL] PPA Tour Canada’s Vancouver 125 continues at The Nest in Delta through December 6 with pro men’s and women’s doubles on December 5 and mixed on December 6, while the Carvana PPA Tour’s 500-point Veolia Malibu Showcase opens December 14 at Pepperdine • [TABLE TENNIS] Semifinals day at the ITTF Mixed Team World Cup in Chengdu on December 5 pairs China with Germany and Japan with South Korea after both finished group play unbeaten, with Sweden beating the United States 8–2 earlier in the 13th–16th-place bracket",
+  "tickerText": "[TENNIS] Toronto North earned its first World Team Tennis win, beating New York Empire 4-1 at Coca-Cola Coliseum on December 5 behind Gabriel Diallo, Bianca Andreescu and Kayla Cross, while Aliona Falei and Clara Burel meet for the WTA 125 title in Angers and Darja Semenistaja faces Ipek Oz in Quito on December 6 • [SQUASH] Platinum finals day at the Milwaukee Hong Kong Open on December 6 at Edinburgh Place pits top seed Mostafa Asal against Paul Coll after Asal beat Diego Elias and Coll got past Mohamad Zakaria, with Hania El Hammamy facing Nour ElSherbini in the women's title match following five-game wins in the semis • [BADMINTON] The HSBC BWF World Tour Finals open in Hangzhou on December 9 with a US$3.5 million purse after Saturday's group draw set An Se-young in women's Group B with Wang Zhi Yi and Tomoka Miyazaki while Lakshya Sen joins Kunlavut Vitidsarn in men's Group B • [PICKLEBALL] PPA Tour Canada's Vancouver 125 at The Nest in Delta wraps December 6 with Matt Burkhardt and Madalina Grigoriu taking pro singles titles and Carlota Trevino with CC Eleven Sacca winning women's doubles 11-3, 11-9 as men's doubles close the C$10,000 season finale • [TABLE TENNIS] China and Japan rematch in the ITTF Mixed Team World Cup final in Chengdu on December 6 after China beat Germany 8-1 and Japan edged Korea Republic 8-6 in the semis, with Germany and South Korea meeting earlier Sunday for bronze in the 20-team event",
   "newsItems": [
     {
-      "title": "Hangzhou Groups Set",
-      "excerpt": "The December 5 draw in Hangzhou split women’s singles so An Se-young shares Group B with Wang Zhi Yi and Tomoka Miyazaki while P.V. Sindhu lands in Group A with Akane Yamaguchi and Chen Yu Fei; Lakshya Sen faces Kunlavut Vitidsarn, Anders Antonsen and Alex Lanier in men’s Group B before the December 9–13 finals week.",
-      "date": "December 5, 2026",
-      "category": "Badminton",
-      "link": "https://sportstar.thehindu.com/badminton/bwf-world-tour-finals-2026-draw-lakshya-sen-pv-sindhu-india-an-se-young-groups-format/article71779917.ece"
-    },
-    {
-      "title": "Chengdu Semis Day",
-      "excerpt": "Unbeaten China and Japan face Germany and South Korea in the ITTF Mixed Team World Cup semi-finals in Chengdu on December 5, while Sweden topped the United States 8–2 and India edged Poland 8–7 in the morning’s 13th–16th-place ties.",
-      "date": "December 5, 2026",
+      "title": "Chengdu Final Sunday",
+      "excerpt": "China and Japan meet again in the ITTF Mixed Team World Cup final in Chengdu on December 6 after semis wins over Germany (8-1) and Korea Republic (8-6); Germany and South Korea contest bronze beforehand in the expanded 20-team field.",
+      "date": "December 6, 2026",
       "category": "Table Tennis",
-      "link": "https://eleventabletennis.com/events/mixed-team-world-cup-2026"
+      "link": "https://www.ittf.com/2026/12/05/china-and-japan-set-up-blockbuster-chengdu-final-after-strong-semi-final-victories/"
     },
     {
-      "title": "Kyrgios Back Dec 12",
-      "excerpt": "Nick Kyrgios will play his first competitive match since Wimbledon at the Tennis Victoria Premier League in Frankston on December 12 after serving a reduced one-month ban, with Tennis Australia declining to comment on a possible Australian Open wildcard.",
-      "date": "December 5, 2026",
+      "title": "Hong Kong Title Day",
+      "excerpt": "PSA Platinum finals on December 6 at Edinburgh Place send Mostafa Asal against Paul Coll and Hania El Hammamy against Nour ElSherbini, capping a week where Coll beat Mohamad Zakaria and El Hammamy ousted Sivasangari Subramaniam in the semi-finals.",
+      "date": "December 6, 2026",
+      "category": "Squash",
+      "link": "https://www.squashinfo.com/events/12031-mens-hong-kong-open-2026"
+    },
+    {
+      "title": "North Wins 4-1 in WTT",
+      "excerpt": "Toronto North beat New York Empire 4-1 at home on December 5 for its first World Team Tennis victory, with Gabriel Diallo and Bianca Andreescu taking singles and the mixed super tiebreak before Kayla Cross clinched the night.",
+      "date": "December 6, 2026",
       "category": "Tennis",
-      "link": "https://www.abc.net.au/news/2026-12-05/nick-kyrgios-returns-tennis-victoria-premier-league-comp/107465432"
+      "link": "https://www.tenniscanada.com/news/pro-tennis/2026/toronto-north-defeats-new-york-empire-4-1-at-home-for-first-world-team-tennis-match-win"
     },
     {
-      "title": "Delta Doubles Weekend",
-      "excerpt": "PPA Tour Canada’s season-ending Vancouver 125 at The Nest in Delta runs through December 6, with pro men’s and women’s doubles on December 5 before mixed doubles close the event on Sunday ahead of the Carvana PPA Tour’s Veolia Malibu Showcase from December 14.",
-      "date": "December 5, 2026",
+      "title": "Vancouver Singles Gold",
+      "excerpt": "Matt Burkhardt rallied past Wil Shaffer in three games and Madalina Grigoriu beat Ella Cosma for the Vancouver 125 singles titles at The Nest on December 5, while Trevino and Sacca took women's doubles on Saturday as men's doubles finish the tour stop.",
+      "date": "December 6, 2026",
       "category": "Pickleball",
-      "link": "https://pickleballer.world/stories/vancouver-125-pro-fields-ppa-tour-canada-season-finale/"
+      "link": "https://worldpickleballmagazine.com/ppa-canada-vancouver-125-burkhardt-grigoriu-singles-doubles-preview/"
     }
   ]
 }
