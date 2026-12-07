@@ -1,33 +1,33 @@
 {
-  "tickerText": "[TENNIS] Toronto North earned its first World Team Tennis win, beating New York Empire 4-1 at Coca-Cola Coliseum on December 5 behind Gabriel Diallo, Bianca Andreescu and Kayla Cross, while Aliona Falei and Clara Burel meet for the WTA 125 title in Angers and Darja Semenistaja faces Ipek Oz in Quito on December 6 • [SQUASH] Platinum finals day at the Milwaukee Hong Kong Open on December 6 at Edinburgh Place pits top seed Mostafa Asal against Paul Coll after Asal beat Diego Elias and Coll got past Mohamad Zakaria, with Hania El Hammamy facing Nour ElSherbini in the women's title match following five-game wins in the semis • [BADMINTON] The HSBC BWF World Tour Finals open in Hangzhou on December 9 with a US$3.5 million purse after Saturday's group draw set An Se-young in women's Group B with Wang Zhi Yi and Tomoka Miyazaki while Lakshya Sen joins Kunlavut Vitidsarn in men's Group B • [PICKLEBALL] PPA Tour Canada's Vancouver 125 at The Nest in Delta wraps December 6 with Matt Burkhardt and Madalina Grigoriu taking pro singles titles and Carlota Trevino with CC Eleven Sacca winning women's doubles 11-3, 11-9 as men's doubles close the C$10,000 season finale • [TABLE TENNIS] China and Japan rematch in the ITTF Mixed Team World Cup final in Chengdu on December 6 after China beat Germany 8-1 and Japan edged Korea Republic 8-6 in the semis, with Germany and South Korea meeting earlier Sunday for bronze in the 20-team event",
+  "tickerText": "[TENNIS] Carlos Alcaraz beat Alexander Zverev 6-2, 7-6(9-7) to win the Nitto ATP Finals in Turin on December 6 while Clara Burel took the WTA 125 Angers title over Aliona Falei and Ipek Oz swept Darja Semenistaja 6-1, 6-0 in Quito • [SQUASH] Mostafa Asal defended the Milwaukee Hong Kong Open with an 11-9, 11-6, 11-5 win over Paul Coll on December 6 and Nour ElSherbini rallied from two games down to beat Hania El Hammamy 3-11, 8-11, 11-6, 11-4, 11-6 in the women's final • [BADMINTON] The HSBC BWF World Tour Finals open group play in Hangzhou on December 9 after the December 7 BWF Awards gala, with An Se-young in women's Group B and Alex Lanier set to face Anders Antonsen on day one of the US$3.5 million season finale • [PICKLEBALL] PPA Tour Asia's PJ Tokyo Challenger begins December 7 at Ariake with pro singles, as Ben Johns pairs home star Yuta Funemizu in men's doubles and Anna Bright in mixed doubles right after Matt Burkhardt swept Vancouver 125 singles and doubles • [TABLE TENNIS] China captured a fourth straight ITTF Mixed Team World Cup title with an 8-1 final win over Japan in Chengdu on December 6, finishing 11-0 behind Lin Shidong and Kuai Man, Wang Chuqin and Sun Yingsha while South Korea beat Germany 8-3 for bronze",
   "newsItems": [
     {
-      "title": "Chengdu Final Sunday",
-      "excerpt": "China and Japan meet again in the ITTF Mixed Team World Cup final in Chengdu on December 6 after semis wins over Germany (8-1) and Korea Republic (8-6); Germany and South Korea contest bronze beforehand in the expanded 20-team field.",
-      "date": "December 6, 2026",
-      "category": "Table Tennis",
-      "link": "https://www.ittf.com/2026/12/05/china-and-japan-set-up-blockbuster-chengdu-final-after-strong-semi-final-victories/"
-    },
-    {
-      "title": "Hong Kong Title Day",
-      "excerpt": "PSA Platinum finals on December 6 at Edinburgh Place send Mostafa Asal against Paul Coll and Hania El Hammamy against Nour ElSherbini, capping a week where Coll beat Mohamad Zakaria and El Hammamy ousted Sivasangari Subramaniam in the semi-finals.",
-      "date": "December 6, 2026",
-      "category": "Squash",
-      "link": "https://www.squashinfo.com/events/12031-mens-hong-kong-open-2026"
-    },
-    {
-      "title": "North Wins 4-1 in WTT",
-      "excerpt": "Toronto North beat New York Empire 4-1 at home on December 5 for its first World Team Tennis victory, with Gabriel Diallo and Bianca Andreescu taking singles and the mixed super tiebreak before Kayla Cross clinched the night.",
-      "date": "December 6, 2026",
+      "title": "Alcaraz Rules Turin",
+      "excerpt": "Carlos Alcaraz defeated Alexander Zverev 6-2, 7-6(9-7) on December 6 to win the Nitto ATP Finals, as Clara Burel rallied past Aliona Falei for the Angers 125 crown and Ipek Oz beat Darja Semenistaja 6-1, 6-0 in Quito.",
+      "date": "December 7, 2026",
       "category": "Tennis",
-      "link": "https://www.tenniscanada.com/news/pro-tennis/2026/toronto-north-defeats-new-york-empire-4-1-at-home-for-first-world-team-tennis-match-win"
+      "link": "https://www.tennis-x.com/tennisscores.php"
     },
     {
-      "title": "Vancouver Singles Gold",
-      "excerpt": "Matt Burkhardt rallied past Wil Shaffer in three games and Madalina Grigoriu beat Ella Cosma for the Vancouver 125 singles titles at The Nest on December 5, while Trevino and Sacca took women's doubles on Saturday as men's doubles finish the tour stop.",
-      "date": "December 6, 2026",
+      "title": "China's Fourth Cup",
+      "excerpt": "China beat Japan 8-1 in Chengdu on December 6 to lift a fourth consecutive ITTF Mixed Team World Cup title after an unbeaten 11-0 week, with South Korea taking bronze 8-3 over Germany earlier Sunday.",
+      "date": "December 7, 2026",
+      "category": "Table Tennis",
+      "link": "https://www.ittf.com/2026/12/06/china-storm-past-japan-to-capture-historic-fourth-consecutive-ittf-mixed-team-world-cup-title/"
+    },
+    {
+      "title": "Tokyo Challenger Opens",
+      "excerpt": "Singles starts the PJ Tokyo Challenger at Ariake on December 7 as Ben Johns teams with Japan's Yuta Funemizu in men's doubles and Anna Bright in mixed, days after Matt Burkhardt won both singles and doubles at the Vancouver 125.",
+      "date": "December 7, 2026",
       "category": "Pickleball",
-      "link": "https://worldpickleballmagazine.com/ppa-canada-vancouver-125-burkhardt-grigoriu-singles-doubles-preview/"
+      "link": "https://pickleball.com/news/ben-johns-yuta-funemizu-to-team-up-at-ppa-asias-tokyo-challenger"
+    },
+    {
+      "title": "Hangzhou Countdown",
+      "excerpt": "The HSBC BWF World Tour Finals group stage begins December 9 in Hangzhou with the world's top eight in each discipline chasing US$3.5 million after Saturday's draw put An Se-young in women's Group B and Alex Lanier against Anders Antonsen on opening day.",
+      "date": "December 7, 2026",
+      "category": "Badminton",
+      "link": "https://bwfworldtourfinals.bwfbadminton.com/news-single/2026/12/05/stage-is-set-for-hangzhou-thriller/"
     }
   ]
 }
