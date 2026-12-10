@@ -1,33 +1,33 @@
 {
-  "tickerText": "[TENNIS] The Next Gen ATP Finals opens in Reggio Calabria on December 9 with Moise Kouame, the youngest qualifier in the event’s history, facing Italian wild card Pierluigi Basile and top seed Martin Landaluce closing the day against Austria’s Joel Schwaerzler • [SQUASH] Pakistan’s Noor Zaman beat compatriot Mohammad Asim Khan 3-1 on December 9 to reach the Sindh Open semi-finals in Karachi and will face Malaysia’s Eain Yow Ng, while top seed Yahya Elnawasany and Mohamed Sharaf set up an all-Egypt last four • [BADMINTON] Reigning Olympic champion An Se-young opened the HSBC BWF World Tour Finals in Hangzhou on December 9 with a 21-17, 21-12 win over Ratchanok Intanon as Takuro Hoki and Yugo Kobayashi also took Group A men’s doubles points against Ben Lane and Sean Vendy • [PICKLEBALL] Rain on December 9 moved the closing day of the PPA Asia 125 Tokyo Challenger indoors at Ariake, where Ben Johns teams with Japan’s Yuta Funemizu in men’s doubles after he and Anna Bright swept the mixed doubles draw on December 8 • [TABLE TENNIS] WTT Finals Hong Kong began at Kai Tak Arena on December 9 with six matches across two sessions, including defending men’s champion Tomokazu Harimoto against Lin Yun-Ju and wild-card pair Wang Chuqin and Sun Yingsha in mixed doubles quarter-finals",
+  "tickerText": "[TENNIS] Next Gen ATP Finals day two on December 10 brings four round-robin matches in Reggio Calabria, with Moise Kouame facing Jan Kumstát, Rei Sakamoto playing Pierluigi Basile, Federico Cinà meeting Joel Schwärzler, and top seed Martin Landaluce closing against Darwin Blanch • [SQUASH] The PSA Bronze Sindh Open crowns its champions on December 10 in Karachi as Malaysia’s Eain Yow Ng meets Egypt’s Yahya Elnawasany in the men’s final and Rachel Arnold faces Farida Mohamed after both semi-finals produced upsets on December 9 • [BADMINTON] An Se-young rallied from a set down to beat Tomoka Miyazaki 16-21, 21-19, 21-3 on December 10 in Hangzhou, Wang Zhiyi edged Ratchanok Intanon 21-17, 16-21, 21-19 to stay alive in Group B, and top men’s doubles seeds Goh/Nur Izzuddin swept Ben Lane and Sean Vendy 21-14, 21-9 • [PICKLEBALL] The PPA Tour Australia 125 Adelaide opens on December 10 at Voyager Playford with 235 players entered and Thursday pro qualifiers from 2 p.m. ahead of the main pro and amateur draw through December 13 • [TABLE TENNIS] WTT Finals Hong Kong’s December 10 slate at Kai Tak Arena features eight last-16 ties, including defending women’s race leader Miwa Harimoto’s winner facing Shi Xunyao, Sun Yingsha against Chen Xingtong, Truls Moregard versus Félix Lebrun, and home hopes Wong Chun Ting and Doo Hoi Kem in mixed doubles",
   "newsItems": [
     {
-      "title": "Next Gen Begins",
-      "excerpt": "Eight of the world’s best players aged 20 and under open the Next Gen ATP Finals in Reggio Calabria on December 9, with 17-year-old Moise Kouame playing Pierluigi Basile at 2 p.m. and top seed Martin Landaluce facing Joel Schwaerzler in the evening session.",
-      "date": "December 9, 2026",
-      "category": "Tennis",
-      "link": "https://www.atptour.com/en/news/next-gen-atp-finals-2026-schedule"
-    },
-    {
-      "title": "Noor Into Sindh Semis",
-      "excerpt": "Noor Zaman defeated Mohammad Asim Khan 11-8, 11-9, 11-13, 11-1 on December 9 to reach the Sindh Open semi-finals in Karachi, where he next meets Malaysia’s Eain Yow Ng after clearing an all-Pakistan quarter-final in 64 minutes.",
-      "date": "December 9, 2026",
-      "category": "Squash",
-      "link": "https://www.dawn.com/news/2049963/noor-overcomes-asim-to-reach-sindh-open-squash-semi-finals"
-    },
-    {
-      "title": "An Se-young Starts Strong",
-      "excerpt": "World No. 1 An Se-young beat Ratchanok Intanon 21-17, 21-12 on December 9 in Hangzhou to open her BWF World Tour Finals Group B campaign, one of five completed group-stage results to start the US$3.5 million season finale.",
-      "date": "December 9, 2026",
+      "title": "Hangzhou Group Races",
+      "excerpt": "An Se-young came back to defeat Tomoka Miyazaki 16-21, 21-19, 21-3 on December 10 to stay atop women’s Group B at the BWF World Tour Finals, while Wang Zhiyi beat Ratchanok Intanon in three games to set up a winner-take-all meeting with the Korean on December 11.",
+      "date": "December 10, 2026",
       "category": "Badminton",
-      "link": "https://bwfworldtourfinals.bwfbadminton.com/results/5602/hsbc-bwf-world-tour-finals-2026/2026-12-09"
+      "link": "https://bwfworldtourfinals.bwfbadminton.com/results/5602/hsbc-bwf-world-tour-finals-2026/2026-12-10"
     },
     {
-      "title": "Tokyo Doubles Day",
-      "excerpt": "The PPA Asia 125 Infomart PJ Tokyo Challenger concludes on December 9 with men’s and women’s doubles at Ariake Coliseum after rain shifted play indoors, headlined by Ben Johns pairing with Yuta Funemizu following his mixed title with Anna Bright on December 8.",
-      "date": "December 9, 2026",
+      "title": "Reggio Day Two",
+      "excerpt": "Round-robin play continues at the Next Gen ATP Finals on December 10 in Reggio Calabria with Kouame–Kumstát, Sakamoto–Basile, Cinà–Schwärzler, and Landaluce–Blanch on the schedule after Landaluce and Cinà won their opening ties on December 9.",
+      "date": "December 10, 2026",
+      "category": "Tennis",
+      "link": "https://www.atptour.com/en/scores/current/tournament/7696/daily-schedule"
+    },
+    {
+      "title": "Kai Tak Round of 16",
+      "excerpt": "Eight singles and mixed-doubles matches fill December 10 at the WTT Finals in Hong Kong, headlined by Sun Yingsha versus Chen Xingtong and a men’s clash between Truls Moregard and Félix Lebrun after Lin Yun-Ju knocked out defending champion Tomokazu Harimoto on opening day.",
+      "date": "December 10, 2026",
+      "category": "Table Tennis",
+      "link": "https://eleventabletennis.com/events/wtt-finals-hong-kong-2026"
+    },
+    {
+      "title": "Adelaide 125 Opens",
+      "excerpt": "PPA Tour Australia’s 125 Adelaide began on December 10 at Voyager Playford with pro qualifiers optional from 2 p.m. local time, launching four days of Tier 5-ranked play for 235 registered players across pro and amateur divisions.",
+      "date": "December 10, 2026",
       "category": "Pickleball",
-      "link": "https://japanpickleball.org/en/ppa-asia-125"
+      "link": "https://ppatour.com.au/calendar/"
     }
   ]
 }
