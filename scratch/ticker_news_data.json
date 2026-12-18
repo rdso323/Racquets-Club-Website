@@ -1,6 +1,20 @@
 {
-  "tickerText": "[BADMINTON] Anders Antonsen defeated Alwi Farhan 21-9, 21-9 on December 13 to win the 2026 BWF World Tour Finals in Hangzhou and reach World No. 1, while China’s Wang Zhiyi beat Chen Yufei 21-19, 21-7 for the women’s title • [TABLE TENNIS] Brazil’s Hugo Calderano edged Shunsuke Togami 4-3 to capture the WTT Finals Hong Kong men’s singles crown on December 13, while Wang Chuqin and Sun Yingsha claimed mixed doubles gold 3-1 • [SQUASH] The 2026 World Squash Team Championships are underway in Cheongju (December 14-19) following Mostafa Asal’s 3-0 win over Paul Coll and Nour El Sherbini’s five-game triumph at the Hong Kong Open • [TENNIS] Top seed Martin Landaluce defeated Darwin Blanch 4-0, 4-2, 3-4(4), 4-2 to win the Next Gen ATP Finals on December 13 as the World Tennis League exhibition kicks off December 17-20 in Bengaluru • [PICKLEBALL] Over 840 players compete at Pepperdine in the PPA Tour Veolia Malibu Showcase (December 14-20) following Ben Johns and Yuta Funemizo’s dominant Tokyo Challenger doubles run",
+  "tickerText": "[SQUASH] History at the World Squash Team Championships in Cheongju on December 17 as fifth-seeded India stunned Switzerland 2-0 (Ramit Tandon and Abhay Singh both winning 3-0) to reach their first-ever semi-final alongside Egypt (3-0 d. USA), England (2-0 d. Malaysia), and France (2-0 d. Hong Kong) • [TENNIS] World Tennis League Season 5 opened December 17 in Bengaluru with the Kites edging the Hawks 19-16 behind Belinda Bencic’s 6-0 win over Iryna Shymanovich, and the Eagles beating the Falcons 23-17 behind Paula Badosa and Nick Kyrgios • [BADMINTON] Anders Antonsen swept Alwi Farhan 21-9, 21-9 to win the 2026 BWF World Tour Finals in Hangzhou and claim World No. 1, while China’s Wang Zhiyi beat Chen Yufei 21-19, 21-7 • [TABLE TENNIS] Hugo Calderano outlasted Shunsuke Togami 4-3 to win WTT Finals Hong Kong men’s singles, while Wang Chuqin and Sun Yingsha took mixed doubles gold 3-1 • [PICKLEBALL] Over 840 players compete at Pepperdine in the PPA Tour Veolia Malibu Showcase (Dec 14-20) after Ben Johns and Yuta Funemizo’s dominant Tokyo Challenger title",
   "newsItems": [
+    {
+      "title": "India Makes Squash History",
+      "excerpt": "Fifth-seeded India upset fourth seeds Switzerland 2-0 on December 17 in Cheongju behind 3-0 wins from Ramit Tandon and Abhay Singh to reach their first-ever World Squash Team Championships semi-final alongside Egypt, England, and France.",
+      "date": "December 17, 2026",
+      "category": "Squash",
+      "link": "https://www.worldsquash.sport/news/"
+    },
+    {
+      "title": "Kites, Eagles Open WTL 5",
+      "excerpt": "World Tennis League Season 5 launched December 17 in Bengaluru with Aussie Mavericks Kites edging Manzi Hawks 19-16 (Belinda Bencic 6-0) and Akrixx Eagles defeating Game Changers Falcons 23-17 behind Paula Badosa and Nick Kyrgios.",
+      "date": "December 17, 2026",
+      "category": "Tennis",
+      "link": "https://www.atptour.com/en/news"
+    },
     {
       "title": "Antonsen Hits World No. 1",
       "excerpt": "Denmark’s Anders Antonsen rallied from an 0-2 group-stage start to sweep Alwi Farhan 21-9, 21-9 in the 2026 BWF World Tour Finals in Hangzhou, claiming his first World No. 1 ranking while Wang Zhiyi won the women’s singles title.",
@@ -14,20 +28,6 @@
       "date": "December 17, 2026",
       "category": "Table Tennis",
       "link": "https://www.worldtabletennis.com/news"
-    },
-    {
-      "title": "World Squash Team Champs",
-      "excerpt": "Powerhouse nations clash in Cheongju, South Korea at the 2026 World Squash Team Championships (Dec 14-19) on the heels of Mostafa Asal and Nour El Sherbini’s Hong Kong Open victories.",
-      "date": "December 17, 2026",
-      "category": "Squash",
-      "link": "https://www.psasquashtour.com/news/"
-    },
-    {
-      "title": "PPA Veolia Malibu Showcase",
-      "excerpt": "More than 840 players wrap up the 2026 Carvana PPA Tour calendar at Pepperdine University (Dec 14-20), following Ben Johns and Yuta Funemizo’s 4-points-dropped title run at the Tokyo Challenger.",
-      "date": "December 17, 2026",
-      "category": "Pickleball",
-      "link": "https://www.ppatour.com/"
     }
   ]
 }
