@@ -2,7 +2,7 @@ import { useEffect, useState } from 'react';
 import { doc, onSnapshot } from 'firebase/firestore';
 import { db } from '../../lib/firebase';
 
-const HARDCODED_TICKER = "INDIAN WELLS M1000 (LIVE): A. Zverev 🇩🇪 d. B. Nakashima 🇺🇸 7-6, 5-7, 6-4 | A. Davidovich Fokina 🇪🇸 d. J. Mensik 🇨🇿 6-2, 4-6, 6-2 | L. Tien 🇺🇸 d. B. Shelton 🇺🇸 7-6, 4-6, 6-3 | A. Sabalenka 🇧🇾 d. J. Cristian 🇷🇴 6-4, 6-1 | T. Gibson 🇦🇺 d. C. Tauson 🇩🇰 7-6, 4-6, 6-4 | SQUASH NZ OPEN: P. Coll 🇳🇿 d. M. Zakaria 🇪🇬 11-7, 11-2, 11-5 | T. Gilis 🇧🇪 d. N. Gilis 🇧🇪 3-1 | BADMINTON ALL ENGLAND: Lin C. 🇹🇼 d. L. Sen 🇮🇳 2-1 | RANKINGS: ATP: 1. Alcaraz 🇪🇸, 2. Sinner 🇮🇹, 3. Djokovic 🇷🇸 | WTA: 1. Sabalenka 🇧🇾, 2. Swiatek 🇵🇱, 3. Rybakina 🇰🇿";
+const HARDCODED_TICKER = "BWF WORLD TOUR FINALS: A. Antonsen 🇩🇰 d. A. Farhan 🇮🇩 21-9, 21-9 (New World No. 1) | Wang Z. 🇨🇳 d. Chen Y. 🇨🇳 21-19, 21-7 | WTT FINALS HONG KONG: H. Calderano 🇧🇷 d. S. Togami 🇯🇵 4-3 | Wang C. & Sun Y. 🇨🇳 win Mixed Doubles 3-1 | SQUASH HK OPEN: M. Asal 🇪🇬 d. P. Coll 🇳🇿 11-9, 11-6, 11-5 | N. El Sherbini 🇪🇬 d. H. El Hammamy 🇪🇬 3-2 | NEXT GEN ATP FINALS: M. Landaluce 🇪🇸 d. D. Blanch 🇺🇸 4-0, 4-2, 3-4(4), 4-2 | PICKLEBALL: PPA Veolia Malibu Showcase underway | B. Johns & Y. Funemizo win Tokyo Challenger";
 
 const Ticker = () => {
     const [tickerText, setTickerText] = useState(HARDCODED_TICKER);

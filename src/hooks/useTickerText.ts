@@ -3,7 +3,7 @@ import { doc, onSnapshot } from 'firebase/firestore';
 import { db } from '../lib/firebase';
 
 export const HARDCODED_TICKER =
-    'Indian Wells: Zverev advances | Sabalenka through to round of 16 | All England: Lin Chun-Yi wins men\'s singles | PSA Squash NZ Open: Paul Coll defends title | Fuqua Racquets Club';
+    'BWF World Tour Finals: Antonsen d. Farhan 21-9, 21-9 to reach World No. 1 | WTT Finals Hong Kong: Calderano d. Togami 4-3 | Squash HK Open: Asal d. Coll 3-0 | Next Gen ATP Finals: Landaluce d. Blanch | PPA Malibu Showcase underway | Fuqua Racquets Club';
 
 let sharedText = HARDCODED_TICKER;
 const subscribers = new Set<() => void>();
