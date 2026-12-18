@@ -1,33 +1,33 @@
 {
-  "tickerText": "[TENNIS] The Next Gen ATP Finals closes its group stage on December 11 in Reggio Calabria with Martin Landaluce and Jan Kumstát already into Saturday’s semis after Thursday wins, while Rei Sakamoto faces Moise Kouame and Joel Schwärzler meets Darwin Blanch for the last two last-four berths • [SQUASH] Malaysia’s Eain Yow Ng lifted the PSA Bronze Sindh Open men’s title on December 10 in Karachi with a 13-11, 11-4, 11-9 win over Yahya Elnawasany, and Egypt’s Farida Mohamed beat Rachel Arnold in straight games as the Creek Club event wrapped • [BADMINTON] Hangzhou’s final group day on December 11 opened with Kim Won Ho and Seo Seung Jae beating Liang Wei Keng and Wang Chang and Goh Sze Fei and Nur Izzuddin edging Takuro Hoki and Yugo Kobayashi, before An Se-young and Wang Zhiyi clash for women’s Group B supremacy and the knockout draw is set after play • [PICKLEBALL] PPA 125 Adelaide moves into pro and amateur singles on December 11 at Voyager Playford, with men’s and women’s pro main draws from 9 a.m. local time among 235 entrants in the Tier 5 stop running through December 13 • [TABLE TENNIS] WTT Finals Hong Kong’s December 11 card at Kai Tak Arena completes the singles round of 16 and hosts mixed-doubles semis, including Wang Manyu versus Hina Hayata and home pair Wong Chun Ting and Doo Hoi Kem after Sun Yingsha survived a seven-game thriller against Chen Xingtong to reach the women’s quarter-finals",
+  "tickerText": "[BADMINTON] Anders Antonsen defeated Alwi Farhan 21-9, 21-9 on December 13 to win the 2026 BWF World Tour Finals in Hangzhou and reach World No. 1, while China’s Wang Zhiyi beat Chen Yufei 21-19, 21-7 for the women’s title • [TABLE TENNIS] Brazil’s Hugo Calderano edged Shunsuke Togami 4-3 to capture the WTT Finals Hong Kong men’s singles crown on December 13, while Wang Chuqin and Sun Yingsha claimed mixed doubles gold 3-1 • [SQUASH] The 2026 World Squash Team Championships are underway in Cheongju (December 14-19) following Mostafa Asal’s 3-0 win over Paul Coll and Nour El Sherbini’s five-game triumph at the Hong Kong Open • [TENNIS] Top seed Martin Landaluce defeated Darwin Blanch 4-0, 4-2, 3-4(4), 4-2 to win the Next Gen ATP Finals on December 13 as the World Tennis League exhibition kicks off December 17-20 in Bengaluru • [PICKLEBALL] Over 840 players compete at Pepperdine in the PPA Tour Veolia Malibu Showcase (December 14-20) following Ben Johns and Yuta Funemizo’s dominant Tokyo Challenger doubles run",
   "newsItems": [
     {
-      "title": "Hangzhou Group Finale",
-      "excerpt": "The HSBC BWF World Tour Finals wrapped group play on December 11 in Hangzhou with 20 round-robin matches, highlighted by An Se-young facing Wang Zhiyi for women’s Group B after morning wins for Kim Won Ho and Seo Seung Jae and Malaysia’s Goh Sze Fei and Nur Izzuddin before the knockout bracket was drawn.",
-      "date": "December 11, 2026",
+      "title": "Antonsen Hits World No. 1",
+      "excerpt": "Denmark’s Anders Antonsen rallied from an 0-2 group-stage start to sweep Alwi Farhan 21-9, 21-9 in the 2026 BWF World Tour Finals in Hangzhou, claiming his first World No. 1 ranking while Wang Zhiyi won the women’s singles title.",
+      "date": "December 17, 2026",
       "category": "Badminton",
-      "link": "https://bwfworldtourfinals.bwfbadminton.com/results/5602/hsbc-bwf-world-tour-finals-2026/2026-12-11"
+      "link": "https://bwfworldtour.bwfbadminton.com/news"
     },
     {
-      "title": "Adelaide Singles Day",
-      "excerpt": "PPA Tour Australia’s 125 Adelaide shifted to pro and amateur singles on December 11 at Voyager Playford, with men’s and women’s pro main draws starting at 9 a.m. as the four-day, 235-player Tier 5 event continues through the weekend.",
-      "date": "December 11, 2026",
-      "category": "Pickleball",
-      "link": "https://pickleballtournaments.com/tournaments/ppa125-adelaide/start-times"
+      "title": "Calderano Wins WTT Finals",
+      "excerpt": "Hugo Calderano captured the biggest World Table Tennis title of his career in Hong Kong, outlasting Japan’s Shunsuke Togami 4-3 in a seven-game thriller while Wang Chuqin and Sun Yingsha won mixed doubles 3-1.",
+      "date": "December 17, 2026",
+      "category": "Table Tennis",
+      "link": "https://www.worldtabletennis.com/news"
     },
     {
-      "title": "Reggio Last Four",
-      "excerpt": "Friday’s final round-robin slate at the Next Gen ATP Finals decides the last semi-finalists in Reggio Calabria, with top seed Martin Landaluce and Jan Kumstát already through and Sakamoto–Kouame plus Blanch–Schwärzler playing for the remaining spots ahead of Saturday’s last four.",
-      "date": "December 11, 2026",
-      "category": "Tennis",
-      "link": "https://www.atptour.com/en/news/next-gen-atp-finals-2026-schedule"
-    },
-    {
-      "title": "Ng, Mohamed Triumph",
-      "excerpt": "Eain Yow Ng edged Yahya Elnawasany in a tight opening game before taking the PSA Bronze Sindh Open men’s crown 13-11, 11-4, 11-9 in Karachi, while Egypt’s Farida Mohamed needed 29 minutes for a straight-games win over Rachel Arnold in the women’s final on December 10.",
-      "date": "December 11, 2026",
+      "title": "World Squash Team Champs",
+      "excerpt": "Powerhouse nations clash in Cheongju, South Korea at the 2026 World Squash Team Championships (Dec 14-19) on the heels of Mostafa Asal and Nour El Sherbini’s Hong Kong Open victories.",
+      "date": "December 17, 2026",
       "category": "Squash",
-      "link": "https://www.dawn.com/news/2050443/malaysias-ng-egypts-farida-claim-sindh-open-titles"
+      "link": "https://www.psasquashtour.com/news/"
+    },
+    {
+      "title": "PPA Veolia Malibu Showcase",
+      "excerpt": "More than 840 players wrap up the 2026 Carvana PPA Tour calendar at Pepperdine University (Dec 14-20), following Ben Johns and Yuta Funemizo’s 4-points-dropped title run at the Tokyo Challenger.",
+      "date": "December 17, 2026",
+      "category": "Pickleball",
+      "link": "https://www.ppatour.com/"
     }
   ]
 }
