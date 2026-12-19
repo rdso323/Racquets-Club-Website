@@ -1,33 +1,33 @@
 {
-  "tickerText": "[SQUASH] History at the World Squash Team Championships in Cheongju on December 17 as fifth-seeded India stunned Switzerland 2-0 (Ramit Tandon and Abhay Singh both winning 3-0) to reach their first-ever semi-final alongside Egypt (3-0 d. USA), England (2-0 d. Malaysia), and France (2-0 d. Hong Kong) • [TENNIS] World Tennis League Season 5 opened December 17 in Bengaluru with the Kites edging the Hawks 19-16 behind Belinda Bencic’s 6-0 win over Iryna Shymanovich, and the Eagles beating the Falcons 23-17 behind Paula Badosa and Nick Kyrgios • [BADMINTON] Anders Antonsen swept Alwi Farhan 21-9, 21-9 to win the 2026 BWF World Tour Finals in Hangzhou and claim World No. 1, while China’s Wang Zhiyi beat Chen Yufei 21-19, 21-7 • [TABLE TENNIS] Hugo Calderano outlasted Shunsuke Togami 4-3 to win WTT Finals Hong Kong men’s singles, while Wang Chuqin and Sun Yingsha took mixed doubles gold 3-1 • [PICKLEBALL] Over 840 players compete at Pepperdine in the PPA Tour Veolia Malibu Showcase (Dec 14-20) after Ben Johns and Yuta Funemizo’s dominant Tokyo Challenger title",
+  "tickerText": "[SQUASH] World Squash Team Championships semi-finals on December 18 in Cheongju saw Egypt sweep England 2-0 and France edge India 2-1 in the men’s draw (India’s first-ever bronze), while Egypt (2-1 d. England) and Malaysia (2-1 d. USA) advanced to the women’s final • [TENNIS] World Tennis League Season 5 Day 2 in Bengaluru on December 18 ended with Manzi Hawks beating Game Changers Falcons 24-21 behind Iryna Shymanovich’s 6-4 singles win and Zizou Bergs/Ramkumar Ramanathan’s 6-3 doubles victory • [BADMINTON] Danish-Icelandic coaching duo Jeppe and Tinna Ludvigsen were appointed on December 18 in Bengaluru to train P.V. Sindhu and Ayush Shetty ahead of BWF’s 3x15 scoring era • [PICKLEBALL] The Carvana PPA Tour Veolia Malibu Showcase reached Pro Quarterfinals on December 18 at Pepperdine University to decide the weekend semi-finalists of the 2026 season finale • [TABLE TENNIS] Sun Yingsha’s record fourth WTT Finals women’s singles title and Hugo Calderano’s 4-3 men’s triumph over Shunsuke Togami highlight the year-end ITTF rankings shake-up",
   "newsItems": [
     {
-      "title": "India Makes Squash History",
-      "excerpt": "Fifth-seeded India upset fourth seeds Switzerland 2-0 on December 17 in Cheongju behind 3-0 wins from Ramit Tandon and Abhay Singh to reach their first-ever World Squash Team Championships semi-final alongside Egypt, England, and France.",
-      "date": "December 17, 2026",
+      "title": "World Squash Finals Set",
+      "excerpt": "Egypt and France reached the men’s final at the 2026 World Squash Team Championships on December 18 in Cheongju as India earned a historic first bronze, while Malaysia stunned USA 2-1 to join Egypt in the women’s final.",
+      "date": "December 18, 2026",
       "category": "Squash",
       "link": "https://www.worldsquash.sport/news/"
     },
     {
-      "title": "Kites, Eagles Open WTL 5",
-      "excerpt": "World Tennis League Season 5 launched December 17 in Bengaluru with Aussie Mavericks Kites edging Manzi Hawks 19-16 (Belinda Bencic 6-0) and Akrixx Eagles defeating Game Changers Falcons 23-17 behind Paula Badosa and Nick Kyrgios.",
-      "date": "December 17, 2026",
+      "title": "Hawks Edge Falcons 24-21",
+      "excerpt": "Manzi Hawks defeated Game Changers Falcons 24-21 on Day 2 of World Tennis League Season 5 in Bengaluru, powered by Iryna Shymanovich’s 6-4 win over Ella Seidel and a 6-3 men’s doubles victory.",
+      "date": "December 18, 2026",
       "category": "Tennis",
       "link": "https://www.atptour.com/en/news"
     },
     {
-      "title": "Antonsen Hits World No. 1",
-      "excerpt": "Denmark’s Anders Antonsen rallied from an 0-2 group-stage start to sweep Alwi Farhan 21-9, 21-9 in the 2026 BWF World Tour Finals in Hangzhou, claiming his first World No. 1 ranking while Wang Zhiyi won the women’s singles title.",
-      "date": "December 17, 2026",
+      "title": "Ludvigsens to Coach Sindhu",
+      "excerpt": "Danish-Icelandic coaching pair Jeppe and Tinna Ludvigsen have been appointed in Bengaluru to lead two-time Olympic medalist P.V. Sindhu and Ayush Shetty ahead of BWF’s 3x15 scoring launch in January.",
+      "date": "December 18, 2026",
       "category": "Badminton",
       "link": "https://bwfworldtour.bwfbadminton.com/news"
     },
     {
-      "title": "Calderano Wins WTT Finals",
-      "excerpt": "Hugo Calderano captured the biggest World Table Tennis title of his career in Hong Kong, outlasting Japan’s Shunsuke Togami 4-3 in a seven-game thriller while Wang Chuqin and Sun Yingsha won mixed doubles 3-1.",
-      "date": "December 17, 2026",
-      "category": "Table Tennis",
-      "link": "https://www.worldtabletennis.com/news"
+      "title": "Malibu Showcase Quarterfinals",
+      "excerpt": "The Carvana PPA Tour Veolia Malibu Showcase moved into Pro Quarterfinals on Friday, December 18 at Pepperdine University, setting the stage for the weekend semi-finals of the 2026 season finale.",
+      "date": "December 18, 2026",
+      "category": "Pickleball",
+      "link": "https://www.ppatour.com/"
     }
   ]
 }
