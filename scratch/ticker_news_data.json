@@ -1,33 +1,33 @@
 {
-  "tickerText": "[TENNIS] World Tennis announced a multi-year deal making the United States the host nation for the Billie Jean King Cup Finals starting September 2027, while Ekaterina Alexandrova won the WTA 125 Open BLS de Limoges • [BADMINTON] Recommended by Lee Chong Wei, BAM appointed Spanish sports science specialist Carlos Rubio Arrabal effective January 1, 2027, ahead of BWF’s new 15x3 scoring era • [TABLE TENNIS] World Table Tennis unveiled a 9% overall prize money increase for the 2027 season as WTT Champions Shanghai tickets go on sale December 23 • [PICKLEBALL] No. 20-seeded qualifiers Will MacKinnon and Alex Emery won seven straight matches for Malibu Men’s Doubles gold and Alix Truong won two titles as pickleball was approved for the 2027 SEA Games • [SQUASH] St. George’s Hill and The Wimbledon Club were named early-round venues for the 2026-27 PSA World Championships in London following Egypt’s World Team Championships sweep",
+  "tickerText": "[TENNIS] Lorenzo Musetti and Casper Ruud replaced Taylor Fritz and Alex de Minaur in Riyadh’s Six Kings Slam (Dec 27-30), while 21-year-old Alex Eala won 2026 WTA Shot of the Year and the 2027 Australian Open qualifying list dropped • [BADMINTON] The Yonex-Sunrise Bangladesh International Series kicked off December 22 in Dhaka with host standout Sibgat Ullah rallying 20-22, 21-18, 21-14 past Aditya Sarvesh • [PICKLEBALL] Veteran pro DJ Young announced his retirement following the PPA Veolia Malibu Showcase, where No. 20 qualifiers Will MacKinnon and Alex Emery took Men’s Doubles gold • [SQUASH] The PSA Tour enters its holiday break ahead of January’s Rich Pakistan Open and the 2027 PSA World Championships in London following Egypt’s World Team Championships sweep • [TABLE TENNIS] ITTF closed 2026 reflecting on London’s centenary World Team Championships and Chengdu’s Mixed Team World Cup ahead of LA28",
   "newsItems": [
     {
-      "title": "BJK Cup Finals Head to USA",
-      "excerpt": "World Tennis announced a multi-year agreement making the United States the host nation for the Billie Jean King Cup Final Eight starting the week of September 20, 2027, marking the U.S.’s first time hosting since 2010.",
-      "date": "December 21, 2026",
+      "title": "Six Kings Slam Adds Musetti, Ruud",
+      "excerpt": "Lorenzo Musetti and Casper Ruud stepped into the Six Kings Slam field in Riyadh (Dec 27-30) replacing Taylor Fritz and Alex de Minaur, while 21-year-old Alex Eala won 2026 WTA Shot of the Year.",
+      "date": "December 22, 2026",
       "category": "Tennis",
-      "link": "https://www.wtatennis.com/news"
+      "link": "https://www.atptour.com/en/news"
     },
     {
-      "title": "BAM Hires Sports Science Chief",
-      "excerpt": "Backed by Lee Chong Wei, the Badminton Association of Malaysia appointed Carlos Rubio Arrabal as director of sports science and medicine starting January 1, 2027, bringing his experience from France’s 2026 Worlds surge.",
-      "date": "December 21, 2026",
+      "title": "Bangladesh Series Opens in Dhaka",
+      "excerpt": "The BWF Yonex-Sunrise Bangladesh International Series began December 22 in Dhaka, highlighted on Day 1 by Sibgat Ullah’s three-game comeback victory (20-22, 21-18, 21-14) over Malaysia’s Aditya Sarvesh.",
+      "date": "December 22, 2026",
       "category": "Badminton",
       "link": "https://bwfbadminton.com/news/"
     },
     {
-      "title": "WTT Boosts 2027 Prize Money",
-      "excerpt": "World Table Tennis announced a 9% overall prize money increase and player-wellbeing upgrades for the 2027 season, with tickets for WTT Champions Shanghai going on sale December 23.",
-      "date": "December 21, 2026",
-      "category": "Table Tennis",
-      "link": "https://www.worldtabletennis.com/news"
-    },
-    {
-      "title": "No. 20 Seeds Stun Malibu",
-      "excerpt": "Qualifiers Will MacKinnon and Alex Emery won seven matches to capture Men’s Doubles gold at the PPA Veolia Malibu Showcase, while Alix Truong took two titles and pickleball gained 2027 SEA Games approval.",
-      "date": "December 21, 2026",
+      "title": "Pickleball Pioneer DJ Young Retires",
+      "excerpt": "Longtime pro DJ Young announced his retirement after the PPA Veolia Malibu Showcase, where 18-year-old qualifier Will MacKinnon and Alex Emery captured Men’s Doubles gold and Alix Truong won two titles.",
+      "date": "December 22, 2026",
       "category": "Pickleball",
       "link": "https://www.ppatour.com/"
+    },
+    {
+      "title": "PSA Tour Heads Into Holiday Pause",
+      "excerpt": "Following Egypt’s fifth consecutive double at the World Squash Team Championships in Cheongju, the PSA Tour pauses for the holidays before resuming in January ahead of the 2027 World Championships in London.",
+      "date": "December 22, 2026",
+      "category": "Squash",
+      "link": "https://www.psasquashtour.com/news/"
     }
   ]
 }
