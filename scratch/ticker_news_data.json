@@ -1,33 +1,33 @@
 {
-  "tickerText": "[TENNIS] Lorenzo Musetti and Casper Ruud replaced Taylor Fritz and Alex de Minaur in Riyadh’s Six Kings Slam (Dec 27-30), while 21-year-old Alex Eala won 2026 WTA Shot of the Year and the 2027 Australian Open qualifying list dropped • [BADMINTON] The Yonex-Sunrise Bangladesh International Series kicked off December 22 in Dhaka with host standout Sibgat Ullah rallying 20-22, 21-18, 21-14 past Aditya Sarvesh • [PICKLEBALL] Veteran pro DJ Young announced his retirement following the PPA Veolia Malibu Showcase, where No. 20 qualifiers Will MacKinnon and Alex Emery took Men’s Doubles gold • [SQUASH] The PSA Tour enters its holiday break ahead of January’s Rich Pakistan Open and the 2027 PSA World Championships in London following Egypt’s World Team Championships sweep • [TABLE TENNIS] ITTF closed 2026 reflecting on London’s centenary World Team Championships and Chengdu’s Mixed Team World Cup ahead of LA28",
+  "tickerText": "[BADMINTON] Three Bangladeshi pairs reached the quarterfinals on December 24 at the Bangladesh International Series in Dhaka, led by Abdul Jahir Tanvir and Gourab Singha upsetting the top-seeded Malaysian duo 21-18, 21-18 • [TENNIS] Six Kings Slam quarterfinals (Dec 27) pair Daniil Medvedev vs. Lorenzo Musetti and Alexander Zverev vs. Casper Ruud (Carlos Alcaraz and Novak Djokovic await in semis) as Coco Gauff and Ben Shelton prep for January 1’s United Cup • [TABLE TENNIS] Tickets for WTT Champions Shanghai (Jan 19-24) went on sale December 23 as WTT’s 2027 calendar takes shape • [PICKLEBALL] PPA Tour and MLP head into 2027 following $10M+ in 2026 ticket revenue (up 60% YoY) and 1.2 billion PickleballTV minutes watched • [SQUASH] PSA Tour’s 2026 Year in Review spotlights Mostafa Asal and Amina Orfi ahead of January’s Tournament of Champions in New York",
   "newsItems": [
     {
-      "title": "Six Kings Slam Adds Musetti, Ruud",
-      "excerpt": "Lorenzo Musetti and Casper Ruud stepped into the Six Kings Slam field in Riyadh (Dec 27-30) replacing Taylor Fritz and Alex de Minaur, while 21-year-old Alex Eala won 2026 WTA Shot of the Year.",
-      "date": "December 22, 2026",
-      "category": "Tennis",
-      "link": "https://www.atptour.com/en/news"
-    },
-    {
-      "title": "Bangladesh Series Opens in Dhaka",
-      "excerpt": "The BWF Yonex-Sunrise Bangladesh International Series began December 22 in Dhaka, highlighted on Day 1 by Sibgat Ullah’s three-game comeback victory (20-22, 21-18, 21-14) over Malaysia’s Aditya Sarvesh.",
-      "date": "December 22, 2026",
+      "title": "Hosts Upset Top Seeds in Dhaka",
+      "excerpt": "Three Bangladeshi pairs stormed into the Bangladesh International Series quarterfinals on December 24, highlighted by Abdul Jahir Tanvir and Gourab Singha’s 21-18, 21-18 men’s doubles upset over Malaysia’s top seeds.",
+      "date": "December 24, 2026",
       "category": "Badminton",
       "link": "https://bwfbadminton.com/news/"
     },
     {
-      "title": "Pickleball Pioneer DJ Young Retires",
-      "excerpt": "Longtime pro DJ Young announced his retirement after the PPA Veolia Malibu Showcase, where 18-year-old qualifier Will MacKinnon and Alex Emery captured Men’s Doubles gold and Alix Truong won two titles.",
-      "date": "December 22, 2026",
-      "category": "Pickleball",
-      "link": "https://www.ppatour.com/"
+      "title": "Six Kings Slam & United Cup Set",
+      "excerpt": "Riyadh’s Six Kings Slam (Dec 27-30) opens with Medvedev vs. Musetti and Zverev vs. Ruud for semifinal spots against Alcaraz and Djokovic, while Coco Gauff and Ben Shelton lead Team USA into January 1’s United Cup.",
+      "date": "December 24, 2026",
+      "category": "Tennis",
+      "link": "https://www.atptour.com/en/news"
     },
     {
-      "title": "PSA Tour Heads Into Holiday Pause",
-      "excerpt": "Following Egypt’s fifth consecutive double at the World Squash Team Championships in Cheongju, the PSA Tour pauses for the holidays before resuming in January ahead of the 2027 World Championships in London.",
-      "date": "December 22, 2026",
-      "category": "Squash",
-      "link": "https://www.psasquashtour.com/news/"
+      "title": "WTT Champions Shanghai On Sale",
+      "excerpt": "World Table Tennis launched ticket sales December 23 for WTT Champions Shanghai (Jan 19-24, 2027), the city’s first WTT Series stop, as ITTF caps 2026 celebrating London’s centenary Worlds.",
+      "date": "December 24, 2026",
+      "category": "Table Tennis",
+      "link": "https://www.worldtabletennis.com/news"
+    },
+    {
+      "title": "PPA, MLP Eye 2027 After Record Year",
+      "excerpt": "Coming off $10M+ in 2026 ticket revenue (60% YoY growth) and 1.2 billion PickleballTV minutes watched, the PPA Tour and MLP shift focus to January ticket pre-sales and the May-August 2027 MLP slate.",
+      "date": "December 24, 2026",
+      "category": "Pickleball",
+      "link": "https://www.ppatour.com/"
     }
   ]
 }
