@@ -1,33 +1,33 @@
 {
-  "tickerText": "[BADMINTON] Three Bangladeshi pairs reached the quarterfinals on December 24 at the Bangladesh International Series in Dhaka, led by Abdul Jahir Tanvir and Gourab Singha upsetting the top-seeded Malaysian duo 21-18, 21-18 • [TENNIS] Six Kings Slam quarterfinals (Dec 27) pair Daniil Medvedev vs. Lorenzo Musetti and Alexander Zverev vs. Casper Ruud (Carlos Alcaraz and Novak Djokovic await in semis) as Coco Gauff and Ben Shelton prep for January 1’s United Cup • [TABLE TENNIS] Tickets for WTT Champions Shanghai (Jan 19-24) went on sale December 23 as WTT’s 2027 calendar takes shape • [PICKLEBALL] PPA Tour and MLP head into 2027 following $10M+ in 2026 ticket revenue (up 60% YoY) and 1.2 billion PickleballTV minutes watched • [SQUASH] PSA Tour’s 2026 Year in Review spotlights Mostafa Asal and Amina Orfi ahead of January’s Tournament of Champions in New York",
+  "tickerText": "[BADMINTON] The Yonex-Sunrise Bangladesh International Series stages both its quarter-finals and semi-finals on December 25 in Dhaka with three host doubles pairs in contention • [TENNIS] Two days out from Riyadh’s Six Kings Slam (Dec 27-30, $6M winner bonus), Alexander Zverev faces Casper Ruud and Daniil Medvedev meets Lorenzo Musetti for semifinal shots at Carlos Alcaraz and Novak Djokovic • [SQUASH] PSA Tour’s January 2027 restart features the Karachi Open (Jan 10-15), Squash in the Land in Cleveland (Jan 12-17), and NYC’s Tournament of Champions (Jan 21-28) • [TABLE TENNIS] ITTF published its final December 2026 (Week 50) world rankings ahead of the 2027 tour and WTT’s 9% prize money boost • [PICKLEBALL] PPA Tour and MLP enter free-agency speculation after posting $10M+ in 2026 ticket revenue and 24% attendance growth",
   "newsItems": [
     {
-      "title": "Hosts Upset Top Seeds in Dhaka",
-      "excerpt": "Three Bangladeshi pairs stormed into the Bangladesh International Series quarterfinals on December 24, highlighted by Abdul Jahir Tanvir and Gourab Singha’s 21-18, 21-18 men’s doubles upset over Malaysia’s top seeds.",
-      "date": "December 24, 2026",
+      "title": "Dhaka Semis Set on Dec 25",
+      "excerpt": "The BWF Yonex-Sunrise Bangladesh International Series holds both its quarter-finals and semi-finals on December 25 in Dhaka, with three Bangladeshi doubles pairs chasing podium spots.",
+      "date": "December 25, 2026",
       "category": "Badminton",
       "link": "https://bwfbadminton.com/news/"
     },
     {
-      "title": "Six Kings Slam & United Cup Set",
-      "excerpt": "Riyadh’s Six Kings Slam (Dec 27-30) opens with Medvedev vs. Musetti and Zverev vs. Ruud for semifinal spots against Alcaraz and Djokovic, while Coco Gauff and Ben Shelton lead Team USA into January 1’s United Cup.",
-      "date": "December 24, 2026",
+      "title": "Six Kings Slam & United Cup Near",
+      "excerpt": "Riyadh’s Six Kings Slam (Dec 27-30) pits Zverev vs. Ruud and Medvedev vs. Musetti for semifinal berths against Alcaraz and Djokovic, days before Team USA and Great Britain open the United Cup on Jan 1.",
+      "date": "December 25, 2026",
       "category": "Tennis",
       "link": "https://www.atptour.com/en/news"
     },
     {
-      "title": "WTT Champions Shanghai On Sale",
-      "excerpt": "World Table Tennis launched ticket sales December 23 for WTT Champions Shanghai (Jan 19-24, 2027), the city’s first WTT Series stop, as ITTF caps 2026 celebrating London’s centenary Worlds.",
-      "date": "December 24, 2026",
-      "category": "Table Tennis",
-      "link": "https://www.worldtabletennis.com/news"
+      "title": "PSA Maps January 2027 Restart",
+      "excerpt": "After its holiday pause, the PSA Squash Tour returns with the Karachi Open (Jan 10-15), Cleveland’s Squash in the Land (Jan 12-17), and New York’s Tournament of Champions (Jan 21-28).",
+      "date": "December 25, 2026",
+      "category": "Squash",
+      "link": "https://www.psasquashtour.com/news/"
     },
     {
-      "title": "PPA, MLP Eye 2027 After Record Year",
-      "excerpt": "Coming off $10M+ in 2026 ticket revenue (60% YoY growth) and 1.2 billion PickleballTV minutes watched, the PPA Tour and MLP shift focus to January ticket pre-sales and the May-August 2027 MLP slate.",
-      "date": "December 24, 2026",
-      "category": "Pickleball",
-      "link": "https://www.ppatour.com/"
+      "title": "ITTF Publishes Year-End Rankings",
+      "excerpt": "The ITTF released its final December 2026 (Week 50) senior and youth world rankings as players enter the winter break ahead of WTT’s 2027 season and 9% prize money increase.",
+      "date": "December 25, 2026",
+      "category": "Table Tennis",
+      "link": "https://www.ittf.com/news/"
     }
   ]
 }
